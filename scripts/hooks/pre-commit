@@ -1,0 +1,7 @@
+#!/bin/sh
+# Checks the files about to be committed (not the working folder, which may hold
+# unfinished pages). Installed with: git config core.hooksPath scripts/hooks
+staged=$(mktemp -d) || exit 1
+trap 'rm -rf "$staged"' EXIT
+git checkout-index --all --prefix="$staged/"
+python3 scripts/check_site.py "$staged"
