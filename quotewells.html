@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quotewells — Skipstone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Quicksand:wght@600;700&display=fallback" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <svg width="40" height="40" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g transform="translate(3.5, -1)">
+            <path d="M 16.8479 21.5526 A 8 8 0 1 1 8.6660 12.0070" stroke="#0E8CA8" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            <path d="M 12.7684 12.9432 A 8 8 0 0 1 16.5502 17.3552" stroke="#0E8CA8" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            <path d="M 21.2640 15.5938 A 5.5 5.5 0 1 1 15.6006 8.5145" stroke="#0E8CA8" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            <path d="M 19.6082 9.8490 A 5.5 5.5 0 0 1 20.8418 11.3910" stroke="#0E8CA8" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            <circle cx="21" cy="10" r="3.5" stroke="#0E8CA8" stroke-width="0.9" fill="none"/>
+          </g>
+        </svg>
+        Skipstone
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+      <a href="index.html" class="back-link">← Back to Home</a>
+    </div>
+    <!-- Page Header -->
+    <section class="page-header container">
+      <div class="product-title">
+        <img src="img/quotewells-icon.png" alt="Quotewells app icon" class="product-icon">
+        <div>
+          <h1>Quotewells</h1>
+          <p class="subtitle">Drop-Quote Puzzles</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Content -->
+    <section class="product-content container">
+      <p class="product-description">
+        Quotewells is a calm word puzzle of the kind you may know as drop quotes or fallen phrases. A hidden quote is broken into columns, and the letters in each column are scrambled. Work out which square each letter belongs in and the quote appears, along with who said it. Each puzzle you solve also adds a piece to a picture, building a beautiful image as you work through a pack. There are no timers, coins, or streaks, and no penalty for trying a letter.
+      </p>
+      <ul class="product-highlights">
+        <li>20 free puzzles in the Starter Pack</li>
+        <li>Three more packs of 60 puzzles each, available via in-app purchase separately or together: Ancient Wisdom, Wit &amp; Humor, and Natural World</li>
+        <li>Quotes from Seneca, Confucius, Marcus Aurelius, Wilde, Twain, Thoreau, Muir, and many more</li>
+        <li>Every puzzle you solve fills in a piece of its pack's picture: a watercolour mosaic, a gold tesserae mosaic, a school of fish, or an orchid painting</li>
+        <li>Tap or drag letters into place, with optional error feedback</li>
+        <li>Works with VoiceOver and other accessibility features</li>
+        <li>For iPhone and iPad</li>
+      </ul>
+
+      <div class="product-meta">
+        <span class="badge badge-teal">Free to Play</span>
+        <span class="badge badge-teal">No ads</span>
+        <span class="badge badge-teal">No login required</span>
+        <span class="badge badge-teal">Works offline</span>
+      </div>
+
+      <div class="product-actions">
+        <!-- When the app is live: make this span a link to the App Store (as on gridspace.html), remove btn-disabled, change the label to "Download on the App Store", and set app_store in scripts/check_site.py -->
+        <span class="btn btn-primary btn-disabled"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg> Coming Soon to the App Store</span>
+        <a href="privacy-quotewells.html" class="btn btn-outline">Privacy Policy</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-copy">&copy; 2026 Skipstone Inc.</span>
+    </div>
+  </footer>
+</body>
+</html>
