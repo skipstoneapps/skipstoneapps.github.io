@@ -32,7 +32,7 @@ APPS = {
     "ripplezen": {
         "name": "RippleZen",
         "app_store": None,  # not released yet
-        "privacy_must_say": ["Firebase Analytics", "does not display ads"],
+        "privacy_must_say": ["Firebase Analytics", "Firebase Crashlytics", "does not display ads"],
     },
 }
 

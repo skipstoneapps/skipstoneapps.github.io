@@ -475,6 +475,20 @@ img {
   scroll-snap-align: start;
 }
 
+/* Landscape screenshots (Quotewells) */
+.screenshot-gallery.landscape img,
+.screenshot-gallery.landscape video {
+  width: min(520px, 85vw);
+}
+
+.screenshot-gallery video {
+  flex-shrink: 0;
+  align-self: flex-start;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  scroll-snap-align: start;
+}
+
 @media (max-width: 767px) {
   .screenshot-gallery img {
     width: 180px;
