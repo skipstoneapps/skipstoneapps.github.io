@@ -567,9 +567,9 @@ img {
 
 /* Not yet released */
 .btn-disabled {
-  background: var(--stone);
-  border-color: var(--line);
-  color: var(--muted);
+  background: var(--surface);
+  border-color: var(--line-strong);
+  color: var(--ink);
   cursor: default;
   pointer-events: none;
 }
