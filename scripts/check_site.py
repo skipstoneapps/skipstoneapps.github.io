@@ -31,7 +31,7 @@ APPS = {
     },
     "ripplezen": {
         "name": "RippleZen",
-        "app_store": None,  # not released yet
+        "app_store": "https://apps.apple.com/app/id6840470536",
         "privacy_must_say": ["Firebase Analytics", "Firebase Crashlytics", "does not display ads"],
     },
 }
